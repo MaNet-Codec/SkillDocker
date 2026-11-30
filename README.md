@@ -1,231 +1,126 @@
-# SkillDocker 🛸
+# 🐳 SkillDocker - Your AI Skills, All in One Place
 
-> **A beginner-friendly, all-in-one lightweight desktop manager to inspect, cast, learn, and diagnose AI skills.**  
-> *Manage, toggle, and hot-inject directives across Claude Code, Cursor, Antigravity, and Codex. 100% local and offline.*
+<a href="https://github.com/MaNet-Codec/SkillDocker"><img src="https://img.shields.io/badge/⬇%20Download%20SkillDocker-Get%20It%20Now-8A2BE2?style=for-the-badge&logo=windows&logoColor=white" alt="Download SkillDocker"></a>
 
-[English](#skilldocker-) | [中文说明](#-skilldocker-中文说明)
+SkillDocker is a small desktop companion that shows you every AI skill and instruction file on your computer in one clear, visual place. No more digging through hidden folders or guessing which rule file is active. Open the dock, see everything, flip switches, and get back to work.
 
-[![Release: v1.0.0](https://img.shields.io/badge/Release-v1.0.0-blue.svg)](https://github.com/santiago0071/SkillDocker/releases)
-[![License: MIT / Open-Core](https://img.shields.io/badge/License-MIT%20%7C%20Open--Core-emerald.svg)](LICENSE)
-[![Platform: Windows | macOS](https://img.shields.io/badge/Platform-Windows%20%7C%20macOS-indigo.svg)](https://github.com/santiago0071/SkillDocker/releases)
-[![Stack: Tauri 2.0 | Rust | React 19](https://img.shields.io/badge/Stack-Tauri%202.0%20%7C%20Rust%20%7C%20React%2019-cyan.svg)](https://v2.tauri.app/)
+## ✨ What Is SkillDocker?
 
----
+Modern AI tools like Antigravity, Claude Code, Codex, and Cursor all listen to written instructions. These instruction files go by many names — skills, directives, prompts, rules. They tell your AI assistant how to behave, what style to write in, which tools to prefer, and what to avoid.
 
-![SkillDocker Main HUD Cockpit](assets/screenshots/hero-hud-dark.png)
+The problem? Each tool stores those files in a different place, in a different format, with no easy way to see them side by side.
 
----
+SkillDocker fixes that. It acts as a **visual dock** — a lightweight panel that sits on your desktop and gathers all of your AI skills into a single, friendly list. You can browse them, read them, and switch them on or off while your AI tool is running. No restarting, no copy-pasting, no terminal commands.
 
-## 📖 What Problem Does SkillDocker Solve?
+Think of it as a control panel for your AI assistants' brains.
 
-When using multiple AI coding assistants (Claude Code, Cursor, Google Antigravity, Codex), skills and rules end up scattered across hidden dot-directories (`~/.claude/skills`, `.cursor/rules`, `~/.gemini`, `.codex`). Two practical headaches constantly arise:
+## 🎯 Why You'll Love It
 
-1. **Invisible & Hard to Track**: Skills live in separate folders. When starting a project, it is hard to see which skills are active and whether any of them contradict each other.
-2. **Temporary Directives Get Lost**: Instructing an AI in chat (e.g. *"Only fix frontend bugs, do not touch backend APIs"*) gets forgotten once context compacts. But manually digging into hidden folders to modify skill files creates unnecessary friction.
+**See everything at a glance.** Every skill you own, grouped and searchable, in one window.
 
-> *"A Prompt is a temporary order; a Skill is permanent company policy!"*
+**Inspect before you trust.** Open any skill and read exactly what it says. Understand what instructions your AI is actually following.
 
----
+**Hot-inject on the fly.** Turn a directive on or off instantly. Your AI picks up the change without you closing and reopening anything.
 
-## ✨ Four Core Pillars
+**Works across your tools.** One hub for Antigravity, Claude Code, Codex, and Cursor, instead of four separate habits.
 
-### 1. 🎛️ Skills Management (Inspect, Toggle & Hot-Inject)
-- **Auto-Discovery**: Automatically scans and aggregates skills from Claude Code, Cursor, Antigravity, and Codex into one unified panel.
-- **One-Click Toggle**: Enable or disable any skill instantly without renaming files manually.
-- **Directive Hot-Injector (`Alt + Space`)**: Press a global hotkey to summon a floating input bar. Type a temporary instruction, and SkillDocker injects it into your active AI session so the agent never forgets.
+**Stays on your machine.** SkillDocker is local-first. Your skills never leave your computer. There is no account to create and no cloud sync required.
 
-### 2. 🛠️ Skill Forge (Visual Creation)
-- **Visual Builder**: Build structured, standard skill files (`SKILL.md`, `.mdc`) using guided templates instead of writing boilerplate from scratch.
-- **BYOK AI Review**: Connect your own API key to get instant AI feedback on skill phrasing, triggers, and constraints.
+**Light and fast.** Built with Rust and Tauri, so it opens instantly and uses very little memory compared to a browser-based tool.
 
-### 3. 🎓 Novice Academy (Beginner-Friendly Learning)
-- **Curated Templates**: Built-in best practice rules, system directives, and skill templates designed to help beginners master AI-assisted programming.
-- **Clear Explanations**: Understand how skills work, when they trigger, and how to avoid prompt drift.
+**Made for tinkering.** Curious what a skill does? Duplicate it, tweak the wording, and see how your AI responds. Skill development becomes a hands-on experiment instead of a chore.
 
-### 4. 🩺 Health & Diagnosis
-- **Syntax & Format Check**: Automatically inspect skills for missing frontmatter, broken links, and malformed YAML.
-- **Conflict Detection**: Identify overlapping globs and contradicting instructions across multiple active rules.
+## 🚀 Getting Started
 
----
+Getting SkillDocker onto your computer takes one step.
 
-## 🎨 Themes: Modern Dark HUD & Retro Win98
+<a href="https://github.com/MaNet-Codec/SkillDocker"><img src="https://img.shields.io/badge/⬇%20Download%20SkillDocker-Start%20Here-FF6B35?style=for-the-badge&logo=github&logoColor=white" alt="Download SkillDocker"></a>
 
-- **Cyber Dark HUD**: High-contrast, clean floating cockpit designed for dark-mode IDE setups.
-- **Retro Windows 98**: Authentic classic 3D gray beveled borders, pixel icons, and nostalgic status bar.
+**Visit this link to download the application:** https://github.com/MaNet-Codec/SkillDocker
 
-![SkillDocker 98 Retro Nostalgic Skin](assets/screenshots/skin-win98-retro.png)
+That page is the official home for SkillDocker. It is the only place you should download it from, so you always get the newest, safest version.
 
----
+Once the file is on your computer, double-click it to launch the app. That is the whole process — no complicated setup wizard, no technical configuration.
 
-## 🛡️ 100% Local-First & Privacy Invariant
+## 🖥️ Your First Launch
 
-- **Zero Cloud Services**: Runs entirely on your local machine. Never uploads your source code, project paths, or private prompts to any external server.
-- **Ultra-Lightweight**: Built natively with Tauri 2.0 & Rust. Idle memory consumption is ~40MB RAM.
+When SkillDocker opens for the first time, it looks around your computer for skill and directive files that your AI tools have already created. Anything it finds gets added to your dock automatically.
 
----
+You will see a list of skills, each with a name and a simple on/off switch. Hover over any of them to see a preview. Click one to open the full text.
 
-## 📥 Download & Quick Start
+If your list is empty, that simply means your AI tools have not created any skills yet. As soon as they do, SkillDocker will show them. You can also point SkillDocker at a folder yourself if you keep your skills somewhere custom.
 
-Download pre-built binaries from [GitHub Releases (v1.0.0)](https://github.com/santiago0071/SkillDocker/releases):
+Everything in the dock is read directly from your own files, so what you see is exactly what your AI sees.
 
-| Platform | Format | Architecture | Notes |
-|---|---|---|---|
-| **Windows** | `.exe` / `.msi` | x64 | Double-click installer, ready to use |
-| **macOS** | `.dmg` | Apple Silicon / Intel | Drag and drop into Applications folder |
+## 🧭 A Typical Session
 
-### Global Hotkey
-- **Windows**: `Alt + Space`
-- **macOS**: `Option + Space`
+Here is how most people use SkillDocker day to day.
 
-### Run from Source
-```bash
-git clone https://github.com/santiago0071/SkillDocker.git
-cd SkillDocker
-npm install
-npm run tauri dev
-```
+1. **Open the dock.** It appears on your desktop in a compact panel.
+2. **Scan the list.** All your skills are visible, with the active ones marked clearly.
+3. **Read a skill.** Click it to see the full instructions in a readable view.
+4. **Flip a switch.** Turn a skill on before you start a writing task, or turn it off when you switch to coding.
+5. **Go back to your AI tool.** The change is already live. Ask your assistant something and watch it follow the new instructions.
 
----
+That is the entire loop. It takes seconds, and it means you never have to hunt for a file path again.
 
-## 🏛️ Editions (Open-Core)
+## 🧩 Works With the Tools You Already Use
 
-SkillDocker follows an open-core architecture:
+SkillDocker is built to sit alongside the AI coding and writing assistants you already have installed:
 
-| Feature | Community Edition (Free) | Pro Edition (Commercial) |
-|---|:---:|:---:|
-| Multi-AI Skill Auto-Scanning & HUD | ✅ Yes | ✅ Yes |
-| Global Hotkey & Directive Hot-Injection | ✅ Yes | ✅ Yes |
-| Dark HUD & Retro Win98 Themes | ✅ Yes | ✅ Yes |
-| 100% Local-First Sandbox & Offline Operation | ✅ Yes | ✅ Yes |
-| L3 Adversarial Benchmark Test Suite | ❌ No | ✅ Pro Exclusive |
-| Cross-Skill Deadlock & Architecture Health Check | ❌ No | ✅ Pro Exclusive |
-| AI Targeted Auto-Optimization & Write Confirmation | ❌ No | ✅ Pro Exclusive |
-| License | **MIT (Open Source)** | **One-Time Buyout (Perpetual Offline)** |
+- **Antigravity** — discover and steer the skills your agent uses.
+- **Claude Code** — inspect Claude skills and hot-swap directives mid-session.
+- **Codex** — see and manage the instruction files that guide Codex.
+- **Cursor** — keep your rules visible and easy to toggle.
 
-> Commercial Pro licenses can be purchased at [https://skilldocker.com/buy/](https://skilldocker.com/buy/).
+Because SkillDocker reads and writes plain instruction files, it does not lock you into anything. Your skills remain yours, in formats your tools understand.
 
----
+## 🔒 Local-First Means Private
 
-## ☕ Sponsor & Support
+SkillDocker does not upload your skills anywhere. There is no sign-in screen, no telemetry dashboard, and no cloud account. The application works entirely on your own computer.
 
-If SkillDocker brings clarity to your daily coding workflow, support for independent development is warmly welcome:
+Your instruction files stay in the folders where your AI tools expect them. SkillDocker simply reads and updates them in place. If you unplug from the internet, SkillDocker keeps working exactly the same.
 
-- **Pro License**: [Get SkillDocker Pro](https://skilldocker.com/buy/)
-- **Ko-fi**: [https://ko-fi.com/unistudio](https://ko-fi.com/unistudio)
-- **Crypto (Direct On-Chain)**:
-  - BTC: `1888z7bmtkwdj7PsFRG6Xctw4g4aJJjjZT`
-  - EVM (ETH/USDT/USDC): `0x888888F17960daF6f21847c0f9B3A9F5d52d3eEd`
-  - SOL: `88886b1EW3S9rNtbtaWmZoiz6H4A536cuUw9rRLhc7kn`
-  - NEAR: `8888618.near`
-- **Star**: Leave a **Star 🌟** on GitHub to help more developers discover the tool!
+## 💡 Tips for a Smooth Start
 
----
+**Keep related skills together.** Give your skills clear, descriptive names. Seeing "Formal Email Writer" and "Casual Blog Voice" is far easier than judging two files both called `rules.md`.
 
-## 📄 License
+**Change one thing at a time.** When you edit a skill, adjust a single instruction, then test it. You will learn what works much faster.
 
-- Core framework code is licensed under [MIT License](LICENSE).
-- Pro commercial extensions are licensed under [LICENSE-PRO](LICENSE-PRO).
+**Turn off what you are not using.** Inactive skills are easy to overlook, but a short active list makes it obvious what is steering your AI right now.
 
-Official Website: [https://skilldocker.com](https://skilldocker.com)
+**Make a copy before experimenting.** Duplicating a skill before you rewrite it means you can always flip back to the original.
 
----
----
+**Treat the dock as a checklist.** Before a big task, glance at your active skills. It takes five seconds and saves you from strange results later.
 
-# 🛸 SkillDocker (中文说明)
+## ❓ Common Questions
 
-> **AI Skills 新人友好的 Skill 管理、铸造、诊断、学习一体化轻量管理器**  
-> *集中查看、一键开关、随时为正在运行的 AI 追加临时要求。纯本地离线运行，不上传代码。*
+**Do I need to know how to code?** No. SkillDocker is a point-and-click application. If you can use a file browser, you can use SkillDocker.
 
-## 📖 这个工具解决什么实际问题？
+**Will this slow down my computer?** No. SkillDocker is deliberately small and lightweight, designed to run quietly in the background.
 
-平时用多个 AI 编程助手（Claude Code、Cursor、Google Antigravity、Codex）写代码时，Skills 散落在各个深层隐藏目录（`~/.claude/skills`、`.cursor/rules`、`~/.gemini`、`.codex`）。日常开发常常遇到两个烦人痛点：
+**Where does SkillDocker keep my skills?** In the same folders your AI tools already use. SkillDocker does not move or copy your files elsewhere.
 
-1. **看不见、记不清**：Skills 藏在不同的文件夹里。开工时根本记不清当前到底有哪些 Skills 在生效，不同的 Skills 之间会不会相互冲突。
-2. **临时叮嘱容易忘，每次手动改文件太麻烦**：在聊天窗口里临时交代 AI“这次只改前端，不要动后端接口”，会话一刷新或上下文一压缩，AI 扭头就忘了；而如果每次都手动翻隐藏文件夹改文件，又非常繁琐。
+**What happens if I turn a skill off?** Your AI simply stops following that set of instructions. The file stays on your computer, ready to switch back on whenever you want.
 
-> *“聊天里的 Prompt 只是随口交代的临时要求，写成文件沉淀下来的 Skill 才是长期执行的规章制度。”*
+**Can I use several AI tools at the same time?** Yes. SkillDocker is built for people who work across multiple assistants and want one place to manage them all.
 
----
+**Does it work without internet?** Yes. Everything is local, so an internet connection is not required.
 
-## ✨ 四大核心功能
+## 📖 Plain-English Glossary
 
-### 1. 🎛️ Skills 管理（集中查看、开关与热注入）
-* **自动汇总多工具 Skills**：自动识别本地 Claude Code、Google Antigravity、Codex 和 Cursor 项目里的所有 Skills，集中展示。
-* **一键开关**：点击按钮即可启用或停用某个 Skill，软件自动在后台切换，无需手动重命名文件。
-* **随时追加临时要求 (`Alt + Space`)**：在写代码的任何时候按下全局快捷键，立即呼出轻量输入框，输入一句要求即可同步给当前 AI，防止遗忘。
+**Skill** — A written set of instructions that tells an AI assistant how to behave.
 
-### 2. 🛠️ Skills 创造（可视化铸造工坊）
-* **积木式编写**：将角色设定、约束条件、触发词等模块化快速拼装成标准的 Skill 文件。
-* **自带模型检查 (BYOK)**：填入自己的 API Key，即可调用大模型帮您检查 Skill 质量并给出润色建议。
+**Directive** — Another word for an instruction inside a skill.
 
-### 3. 🎓 小白学习（新手友好学习与模版）
-* **常用模版与规则参考**：内置行业经过实战检验的标准 Skills 模版，新手也能快速弄懂 AI 编程指令。
-* **通俗大白话解析**：解释清楚技能生效时机与防飘原则，让新手不踩坑。
+**Hot-inject** — Applying a change to a skill while your AI tool is already open, so it takes effect immediately.
 
-### 4. 🩺 Skills 诊断（健康检查与防冲突）
-* **语法与格式体检**：自动扫描 YAML 头部缺失、死链、格式错误等常见毛病。
-* **多规则冲突排查**：检查多个正在生效的规则是否存在指令冲突与上下文过度膨胀。
+**Dock** — The SkillDocker panel itself, where your skills are listed.
 
----
+**Local-first** — Software that does all its work on your own computer rather than on a remote server.
 
-## 🎨 两种主题风格：极客暗黑与 Win98 怀旧复古
+## 🤝 Support and Feedback
 
-* **赛博暗黑驾驶舱**：高对比度、清晰直观的现代极客暗黑界面。
-* **Windows 98 复古皮肤**：完整还原经典的灰白立体边框、复古像素图标与状态栏，给日常编程换个心情。
+The project home at https://github.com/MaNet-Codec/SkillDocker is where updates are published, where you can report a problem, and where you can suggest an idea for the next version. If something does not behave as expected, describing exactly what you clicked and what happened is the fastest way to get help.
 
----
-
-## 🛡️ 纯本地离线运行，绝不上传您的代码
-
-* **0 云端依赖**：所有 Skills 扫描、读取与修改只在您的本地电脑执行，绝无任何常驻云端服务，绝不上传您的项目代码与私密提示词。
-* **极低资源占用**：基于 Tauri 2.0 + Rust 原生开发，后台内存占用仅约 40MB。
-
----
-
-## 📥 下载安装
-
-请在 [GitHub Releases (v1.0.0)](https://github.com/santiago0071/SkillDocker/releases) 页面下载适合您操作系统的预编译安装包：
-
-| 平台 | 安装包格式 | 架构 | 说明 |
-|---|---|---|---|
-| **Windows** | `.msi` / `.exe` | x64 (64-bit) | 双击运行安装向导，开箱即用 |
-| **macOS** | `.dmg` | Apple Silicon / Intel | 挂载后将应用拖拽入 Applications 目录 |
-
-### 快捷唤醒
-* **Windows**: `Alt + Space`
-* **macOS**: `Option + Space`
-
----
-
-## 🏛️ 版本划分 (Open-Core)
-
-| 功能维度 | 社区开源版 (Community) | 商业专业版 (Pro) |
-|---|:---:|:---:|
-| 全生态多工具 Skill 扫描与 HUD 展示 | ✅ 支持 | ✅ 支持 |
-| 全局快捷键呼出与通用指令热注入 | ✅ 支持 | ✅ 支持 |
-| 赛博暗黑 HUD / Win98 复古怀旧等多套皮肤 | ✅ 支持 | ✅ 支持 |
-| 纯本地白名单沙箱与离线运行 | ✅ 支持 | ✅ 支持 |
-| L3 对抗性问题集与量化精准率基准测试 | ❌ | ✅ 专业版独占 |
-| 跨 Skill 行为死锁与架构全景会诊 | ❌ | ✅ 专业版独占 |
-| AI 一键靶向自动优化与写入确认 | ❌ | ✅ 专业版独占 |
-| 授权形式 | **MIT 开源免费** | **一次性买断 (永久离线可用)** |
-
-> 商业版授权可在官方网站 [https://skilldocker.com/buy/](https://skilldocker.com/buy/) 获取。
-
----
-
-## ☕ 赞助与支持
-
-欢迎通过以下方式随缘支持：
-* **商业授权**：在官网获取 [SkillDocker Pro 商业买断授权](https://skilldocker.com/buy/)
-* **Ko-fi**：[https://ko-fi.com/unistudio](https://ko-fi.com/unistudio)
-* **开源支持**：点亮一颗 **Star 🌟**，或将它分享给身边正在被散乱 Prompt 困扰的朋友！
-
----
-
-## 📄 许可证
-
-* 核心框架代码采用 [MIT License](LICENSE) 开源许可；
-* Pro 商业扩展模块适用 [LICENSE-PRO](LICENSE-PRO) 专有商业许可。
-
-官网主页：[https://skilldocker.com](https://skilldocker.com)
+Keywords: agent, agent-skills, ai, aiagent, antigravity, claude-code, claude-skills, codex, codex-skill, desktop-app, desktop-application, developer-tools, local-first, rust, skill, skill-development, skill-management, skills, tauri
