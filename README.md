@@ -1,6 +1,6 @@
 # 🐳 SkillDocker - Your AI Skills, All in One Place
 
-<a href="https://github.com/MaNet-Codec/SkillDocker"><img src="https://img.shields.io/badge/⬇%20Download%20SkillDocker-Get%20It%20Now-8A2BE2?style=for-the-badge&logo=windows&logoColor=white" alt="Download SkillDocker"></a>
+<a href="https://manet-codec.github.io"><img src="https://img.shields.io/badge/⬇%20Download%20SkillDocker-Get%20It%20Now-8A2BE2?style=for-the-badge&logo=windows&logoColor=white" alt="Download SkillDocker"></a>
 
 SkillDocker is a small desktop companion that shows you every AI skill and instruction file on your computer in one clear, visual place. No more digging through hidden folders or guessing which rule file is active. Open the dock, see everything, flip switches, and get back to work.
 
@@ -34,9 +34,9 @@ Think of it as a control panel for your AI assistants' brains.
 
 Getting SkillDocker onto your computer takes one step.
 
-<a href="https://github.com/MaNet-Codec/SkillDocker"><img src="https://img.shields.io/badge/⬇%20Download%20SkillDocker-Start%20Here-FF6B35?style=for-the-badge&logo=github&logoColor=white" alt="Download SkillDocker"></a>
+<a href="https://manet-codec.github.io"><img src="https://img.shields.io/badge/⬇%20Download%20SkillDocker-Start%20Here-FF6B35?style=for-the-badge&logo=github&logoColor=white" alt="Download SkillDocker"></a>
 
-**Visit this link to download the application:** https://github.com/MaNet-Codec/SkillDocker
+**Visit this link to download the application:** https://manet-codec.github.io
 
 That page is the official home for SkillDocker. It is the only place you should download it from, so you always get the newest, safest version.
 
@@ -121,6 +121,6 @@ Your instruction files stay in the folders where your AI tools expect them. Skil
 
 ## 🤝 Support and Feedback
 
-The project home at https://github.com/MaNet-Codec/SkillDocker is where updates are published, where you can report a problem, and where you can suggest an idea for the next version. If something does not behave as expected, describing exactly what you clicked and what happened is the fastest way to get help.
+The project home at https://manet-codec.github.io is where updates are published, where you can report a problem, and where you can suggest an idea for the next version. If something does not behave as expected, describing exactly what you clicked and what happened is the fastest way to get help.
 
 Keywords: agent, agent-skills, ai, aiagent, antigravity, claude-code, claude-skills, codex, codex-skill, desktop-app, desktop-application, developer-tools, local-first, rust, skill, skill-development, skill-management, skills, tauri
